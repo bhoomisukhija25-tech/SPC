@@ -14,7 +14,7 @@ Sample Input
 Sample Output
 
 10 20 30
-/*
+*/
 int main(){
     int a,b,c;
     scanf("%d",&a);
